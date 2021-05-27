@@ -9,11 +9,13 @@ Finalización del sprint: 28/05/2021
 * ISSUE #8: Request a API
 
 ## Retrospectiva ##
+La planificación del Sprint se cumplió, logrando el objetivo. 
 ### Bien ###
- 
+Cada una de las Issues de este Sprint ofrece valor agregado al proyecto. 
 
 ### A mejorar ###
- 
+Nada por el momento.
 
 ### Problemas ###
+Nada por el momento. 
  
