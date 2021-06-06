@@ -10,8 +10,10 @@ Finalización del sprint: 04/06/2021
 * ISSUE #12: Deploy a GitHub Pages
 
 ## Retrospectiva ##
-
+Sobre el cierre se pudieron resolver varios de los pendientes, valio la pena el sacrificio.
+Issues 10 y 12 tienen pendientes aún.
 ### Bien ###
-
+Refactor del codigo, optimizacion, aplicación de Context.
 
 ### A mejorar ###
+PLANIFICAR MEJOR!
