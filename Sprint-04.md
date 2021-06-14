@@ -10,8 +10,10 @@ Finalización del sprint: 13/06/2021
 * ISSUE #14: Control gral de avances
 
 ## Retrospectiva ##
+Se pudo completar el proyecto, respetando las issues y sprints definidos.
 
 ### Bien ###
-
+Refactor del codigo, optimizacion y limpieza, agregado de Paginacion para el historial.
 
 ### A mejorar ###
+Queda pendiente a futuro un refactor general, buscando agregar/probar nuevas funcionalidades y estilos que agreguen valor al diseño. 
